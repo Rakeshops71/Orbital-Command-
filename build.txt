@@ -1,0 +1,234 @@
+﻿
+> space-debris-tracker@0.0.0 build
+> vite build
+
+node.exe : [33mYou 
+are using Node.js 
+22.9.0. Vite requires 
+Node.js version 
+20.19+ or 22.12+. 
+Please upgrade your 
+Node.js version.[39m
+At C:\Program Files\no
+dejs\npm.ps1:29 char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([33mYou a   
+ re us...s version    
+.[39m:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+file:///C:/Users/bbrak
+/Desktop/SpaceDebris/s
+pace-debris-tracker/no
+de_modules/rolldown/di
+st/shared/binding-BV_U
+WDF3.mjs:507
+		if 
+(loadErrors.length > 
+0) throw new 
+Error("Cannot find 
+native binding. npm 
+has a bug related to 
+optional dependencies 
+(https://github.com/np
+m/cli/issues/4828). 
+Please try `npm i` 
+again after removing 
+both 
+package-lock.json and 
+node_modules 
+directory.", { cause: 
+loadErrors.reduce((err
+, cur) => {
+		                    
+             ^
+
+Error: Cannot find 
+native binding. npm 
+has a bug related to 
+optional dependencies 
+(https://github.com/np
+m/cli/issues/4828). 
+Please try `npm i` 
+again after removing 
+both 
+package-lock.json and 
+node_modules 
+directory.
+    at file:///C:/User
+s/bbrak/Desktop/SpaceD
+ebris/space-debris-tra
+cker/node_modules/roll
+down/dist/shared/bindi
+ng-BV_UWDF3.mjs:507:36
+    at file:///C:/User
+s/bbrak/Desktop/SpaceD
+ebris/space-debris-tra
+cker/node_modules/roll
+down/dist/shared/bindi
+ng-BV_UWDF3.mjs:9:48
+    at file:///C:/User
+s/bbrak/Desktop/SpaceD
+ebris/space-debris-tra
+cker/node_modules/roll
+down/dist/shared/parse
+-nWsWXhOL.mjs:39:46
+    at ModuleJob.run (
+node:internal/modules/
+esm/module_job:262:25)
+    at async onImport.
+tracePromise.__proto__
+ (node:internal/module
+s/esm/loader:483:26)
+    at async 
+CAC.<anonymous> (file:
+///C:/Users/bbrak/Desk
+top/SpaceDebris/space-
+debris-tracker/node_mo
+dules/vite/dist/node/c
+li.js:764:28) {
+  [cause]: Error: 
+Cannot find module '@r
+olldown/binding-win32-
+x64-msvc'
+  Require stack:
+  - C:\Users\bbrak\Des
+ktop\SpaceDebris\space
+-debris-tracker\node_m
+odules\rolldown\dist\s
+hared\binding-BV_UWDF3
+.mjs
+      at Module._resol
+veFilename (node:inter
+nal/modules/cjs/loader
+:1248:15)
+      ... 4 lines 
+matching cause stack 
+trace ...
+      at require (node
+:internal/modules/help
+ers:135:16)
+      at 
+requireNative (file://
+/C:/Users/bbrak/Deskto
+p/SpaceDebris/space-de
+bris-tracker/node_modu
+les/rolldown/dist/shar
+ed/binding-BV_UWDF3.mj
+s:147:21)
+      at file:///C:/Us
+ers/bbrak/Desktop/Spac
+eDebris/space-debris-t
+racker/node_modules/ro
+lldown/dist/shared/bin
+ding-BV_UWDF3.mjs:475:
+18
+      at file:///C:/Us
+ers/bbrak/Desktop/Spac
+eDebris/space-debris-t
+racker/node_modules/ro
+lldown/dist/shared/bin
+ding-BV_UWDF3.mjs:9:48
+      at file:///C:/Us
+ers/bbrak/Desktop/Spac
+eDebris/space-debris-t
+racker/node_modules/ro
+lldown/dist/shared/par
+se-nWsWXhOL.mjs:39:46 
+{
+    code: 
+'MODULE_NOT_FOUND',
+    requireStack: [
+      'C:\\Users\\bbra
+k\\Desktop\\SpaceDebri
+s\\space-debris-tracke
+r\\node_modules\\rolld
+own\\dist\\shared\\bin
+ding-BV_UWDF3.mjs'
+    ],
+    cause: Error: 
+Cannot find module './
+rolldown-binding.win32
+-x64-msvc.node'
+    Require stack:
+    - C:\Users\bbrak\D
+esktop\SpaceDebris\spa
+ce-debris-tracker\node
+_modules\rolldown\dist
+\shared\binding-BV_UWD
+F3.mjs
+        at Module._res
+olveFilename (node:int
+ernal/modules/cjs/load
+er:1248:15)
+        at 
+Module._load (node:int
+ernal/modules/cjs/load
+er:1074:27)
+        at TracingChan
+nel.traceSync (node:di
+agnostics_channel:315:
+14)
+        at 
+wrapModuleLoad (node:i
+nternal/modules/cjs/lo
+ader:217:24)
+        at 
+Module.require (node:i
+nternal/modules/cjs/lo
+ader:1339:12)
+        at require (no
+de:internal/modules/he
+lpers:135:16)
+        at 
+requireNative (file://
+/C:/Users/bbrak/Deskto
+p/SpaceDebris/space-de
+bris-tracker/node_modu
+les/rolldown/dist/shar
+ed/binding-BV_UWDF3.mj
+s:142:12)
+        at file:///C:/
+Users/bbrak/Desktop/Sp
+aceDebris/space-debris
+-tracker/node_modules/
+rolldown/dist/shared/b
+inding-BV_UWDF3.mjs:47
+5:18
+        at file:///C:/
+Users/bbrak/Desktop/Sp
+aceDebris/space-debris
+-tracker/node_modules/
+rolldown/dist/shared/b
+inding-BV_UWDF3.mjs:9:
+48
+        at file:///C:/
+Users/bbrak/Desktop/Sp
+aceDebris/space-debris
+-tracker/node_modules/
+rolldown/dist/shared/p
+arse-nWsWXhOL.mjs:39:4
+6 {
+      code: 
+'MODULE_NOT_FOUND',
+      requireStack: [
+        'C:\\Users\\bb
+rak\\Desktop\\SpaceDeb
+ris\\space-debris-trac
+ker\\node_modules\\rol
+ldown\\dist\\shared\\b
+inding-BV_UWDF3.mjs'
+      ]
+    }
+  }
+}
+
+Node.js v22.9.0

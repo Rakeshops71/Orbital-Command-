@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/celestrak/:match*",
+      "destination": "https://celestrak.org/:match*"
+    }
+  ]
+}
